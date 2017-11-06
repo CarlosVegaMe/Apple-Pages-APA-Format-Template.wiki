@@ -1,4 +1,6 @@
 Welcome to the Apple-Pages-APA-Format-Template wiki!
+# Info
+[This article explores the format and styles used specifically in Apple Pages (Word Processor) to write a standard manuscript based on the APA (American Psychological Association) format, from the information provided from PurdueOwl’s guidelines. The general format, writing and general overview is discussed for each part of the manuscript.]
 
 # General Style
 The format is designed to provide a framework for writers. This framework allows works to be organized, readable and reproducible by means of scanning and printing.
